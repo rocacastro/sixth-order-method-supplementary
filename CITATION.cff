@@ -1,5 +1,7 @@
 cff-version: 1.2.0
 
+license: "MIT"
+
 message: "If you use this software, please cite this repository and the associated article."
 
 title: "Supplementary code and numerical data for an efficient sixth-order method for solving systems of nonlinear equations"
