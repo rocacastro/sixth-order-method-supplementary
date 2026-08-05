@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated article and this repository."
+title: "Supplementary code for an efficient sixth-order method for nonlinear systems"
+type: software
+version: 1.0.0
+authors:
+  - family-names: Castro
+    given-names: Rodrigo
+  - family-names: Restrepo
+    given-names: Oscar
+  - family-names: Echeverri
+    given-names: Luis
