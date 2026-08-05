@@ -1,12 +1,40 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite the associated article and this repository."
-title: "Supplementary code for an efficient sixth-order method for nonlinear systems"
+
+message: "If you use this software, please cite this repository and the associated article."
+
+title: "Supplementary code and numerical data for an efficient sixth-order method for solving systems of nonlinear equations"
+
 type: software
+
 version: 1.0.0
+
+date-released: 2026-08-04
+
+url: "https://github.com/rocacastro/sixth-order-method-supplementary"
+
+abstract: >
+  Python implementations, numerical results, execution-time measurements,
+  and logarithmic error plots for methods M1, M2, and M3 applied to the
+  nonlinear systems S1-S7. The repository provides the supplementary and
+  reproducibility material associated with the study of an efficient
+  sixth-order iterative method for solving systems of nonlinear equations.
+
 authors:
-  - family-names: Castro
-    given-names: Rodrigo
-  - family-names: Restrepo
-    given-names: Oscar
-  - family-names: Echeverri
-    given-names: Luis
+  - family-names: "Castro Marín"
+    given-names: "Rodrigo"
+    affiliation: "Universidad de Valparaíso"
+
+  - family-names: "Restrepo"
+    given-names: "Óscar A."
+
+  - family-names: "Echeverri"
+    given-names: "Luis F."
+
+keywords:
+  - nonlinear systems
+  - iterative methods
+  - sixth-order convergence
+  - computational efficiency
+  - arbitrary-precision arithmetic
+  - reproducible research
+  - Python
