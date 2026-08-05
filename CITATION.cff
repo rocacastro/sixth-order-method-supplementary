@@ -20,15 +20,20 @@ abstract: >
   sixth-order iterative method for solving systems of nonlinear equations.
 
 authors:
-  - family-names: "Castro Marín"
+  - family-names: "Castro"
     given-names: "Rodrigo"
-    affiliation: "Universidad de Valparaíso"
+    affiliation: "Instituto de Matemáticas, Universidad de Valparaíso, Valparaíso, Chile"
+    email: "rodrigo.castrom@uv.cl"
 
   - family-names: "Restrepo"
-    given-names: "Óscar A."
+    given-names: "Oscar"
+    affiliation: "Instituto de Física, Universidad de Antioquia, A.A. 1226, Medellín, Colombia"
+    email: "oantonio.restrepo@udea.edu.co"
 
   - family-names: "Echeverri"
-    given-names: "Luis F."
+    given-names: "Luis"
+    affiliation: "Instituto de Matemáticas, Universidad de Antioquia, Medellín, Colombia"
+    email: "lfernando.echeverri@udea.edu.co"
 
 keywords:
   - nonlinear systems
