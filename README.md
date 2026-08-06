@@ -3,6 +3,20 @@
 This repository contains the Python implementations and numerical material
 associated with the comparison of methods M1, M2, and M3 on systems S1--S7.
 
+## Supplementary mathematical note
+
+A detailed discussion of classical optimization benchmarks and network
+models included in the Hadamard-factorizable class is available in:
+
+[Known subfamilies included in the Hadamard-factorizable class](docs/known_subfamilies_in_hadamard_class.pdf)
+
+The note provides detailed proofs and examples for:
+
+- the Rastrigin gradient system;
+- the Griewank gradient system;
+- coupled-cell networks with synchronization subspaces;
+- the SIS epidemic model on regular networks.
+
 ## Scope
 
 The files `scripts/s1_m1_m2_m3.py` through `scripts/s6_m1_m2_m3.py` are
